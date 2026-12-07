@@ -1,0 +1,287 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+.container {
+  background-image: url("BurgerImg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  padding: 20px 150px 0;
+  vertical-align: top;
+  flex-wrap: nowrap;
+  flex-direction: none;
+}
+
+.title h3 {
+  font-family: "Lobster", cursive;
+  color: white;
+  font-size: 50px;
+  font-weight: 400;
+}
+
+.links {
+  text-transform: uppercase;
+  gap: 30px;
+  font-size: 25px;
+}
+
+.links a,
+.order,
+.more,
+.orderOnline {
+  color: white;
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: #e5a723;
+}
+
+.order,
+.more,
+.orderOnline {
+  display: inline-block;
+  padding: 8px 25PX;
+  border-radius: 30px;
+  background: #e5a723;
+  color: white;
+  font-weight: 50;
+  font-size: 17px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.content {
+  width: 100%;
+  padding: 120px 0 50px 100px;
+}
+
+h1 {
+  color: white;
+  font-size: 50px;
+  font-weight: 200;
+  font-family: "Lobster", cursive;
+  width: 70%;
+  margin: 0 50px 20px;
+  line-height: 1.2;
+}
+
+.content p {
+  color: white;
+  font-size: 14px;
+  width: 40%;
+  margin: 0 50px 20px;
+}
+
+.content .order{
+  margin: 0 50px 20px;
+}
+
+.container2 {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  padding: 70px;
+}
+
+.imgs {
+  width: 165px;
+  height: 165px;
+  border-radius: 100%;
+  border: 5px solid #ffbe33;
+  overflow: hidden;
+}
+
+.imgs img,
+.imgs2 img,
+.card-top img {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s ease;
+}
+
+.card {
+  background-color: #222831;
+  border-radius: 5px;
+  padding: 15px;
+  display: flex;
+  width: 38%;
+  height: 38%;
+  align-items: center;
+  gap: 10px;
+}
+
+.offer {
+  color: white;
+  font-size: 20px;
+}
+
+.offer h2 {
+  font-weight: 200;
+  font-family: "Lobster", cursive;
+  line-height: 0.9;
+  font-size: 25px;
+  margin: 0;
+}
+
+.percent {
+  font-size: 50px;
+  font-family: "Lobster", cursive;
+  margin: 0;
+}
+
+.off {
+  font-family: "Lobster", cursive;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.offer .order {
+  display: flex;
+}
+
+.imgs:hover img,
+.imgs2:hover img,
+.card-top:hover img {
+  transform: scale(1.1);
+}
+
+.tit h2 {
+  font-size: 30px;
+  font-family: "Lobster", cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 200;
+  line-height: 2.6;
+  margin: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding-bottom: 50px;
+}
+
+.container4 {
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.contain1,
+.contain2,
+.contain3 {
+  background-color: #222831;
+  border-radius: 25px;
+  width: 330px;
+  min-height: 60vh;
+}
+
+.card-top {
+  background-color: #eef0f2;
+  padding: 30px;
+  border-radius: 25px 25px 0px 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contain1 img {
+  width: 70%;
+  height: 165px;
+}
+
+.card-bottom {
+  color: white;
+  width: 80%;
+  margin: 30px;
+}
+
+.card-bottom h2 {
+  line-height: 0.3;
+}
+
+.contain2 img {
+  width: 75%;
+  height: 165px;
+}
+
+.contain3 img {
+  width: 55%;
+  height: 165px;
+}
+
+.moree {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.order {
+  width: 150px;
+  padding-right: 0;
+}
+
+.orderOnline {
+  width: 215px;
+}
+
+.links {
+  margin-top: 40px;
+}
+
+.orderOnline:hover,
+.order:hover,
+.moree:hover {
+  opacity: 0.9;
+}
+
+.sections {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.sections a {
+  display: inline-block;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  padding: 10px 24px;
+  font-size: 20px;
+  border-radius: 999px;
+  color: #222;
+  transition: background-color 0.15s, color 0.15s;
+  text-transform: uppercase;
+}
+
+.sections a:hover {
+  background-color: #222831;
+  color: white;
+}
